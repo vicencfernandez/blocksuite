@@ -3,8 +3,8 @@
 Página de inicio de BlockSuite, en castellano, catalán, gallego e inglés. Da acceso a tres herramientas para trabajar con datos mediante bloques, sin registro y sin inteligencia artificial:
 
 - **Blocklytics**: analizar datos (disponible)
-- **Blockviz**: visualizar datos (en desarrollo)
-- **Blockstory**: crear presentaciones a partir de una pirámide Minto (en desarrollo)
+- **Blockviz**: visualizar datos (en pruebas)
+- **Blockstory**: crear presentaciones a partir de una pirámide Minto (en pruebas)
 
 👉 **Abrir la página:** https://vicencfernandez.github.io/blocksuite/
 
