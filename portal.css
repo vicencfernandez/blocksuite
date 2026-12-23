@@ -91,4 +91,8 @@ a.tarjeta:hover{border-color:var(--c);box-shadow:var(--sombra);transform:transla
   .marca img{width:28px;height:28px}
   .hero{padding-top:56px}
 }
+@media (max-width:350px){
+  .idiomas button{min-width:30px}
+  .top-in{gap:8px}
+}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}

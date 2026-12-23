@@ -1,5 +1,5 @@
-/* Textos de la portada en castellano (es), catalán (ca) e inglés (en).
-   Para cambiar un texto basta con editarlo aquí; las claves son las mismas en los tres idiomas. */
+/* Textos de la portada en castellano (es), catalán (ca), gallego (gl) e inglés (en).
+   Para cambiar un texto basta con editarlo aquí; las claves son las mismas en los cuatro idiomas. */
 window.TEXTOS = {
   es: {
     titulo: 'BlockSuite · Analizar, visualizar y presentar datos con bloques',
@@ -43,6 +43,28 @@ window.TEXTOS = {
     sobre_lab_t: 'TechTalent-Lab',
     sobre_lab_p: 'El Laboratori per al Desenvolupament del Talent Tècnic de la UPC estudia la intersecció entre persones, dades i tecnologia a les organitzacions, amb recerca científica, formació per a empreses i consultoria estratègica. Les seves dues línies són la gestió del talent i la tecnologia, i la visualització i l’storytelling amb dades.',
     sobre_lab_enlace: 'Visita el TechTalent-Lab',
+    pie: 'Universitat Politècnica de Catalunya · TechTalent-Lab',
+  },
+  gl: {
+    titulo: 'BlockSuite · Analizar, visualizar e presentar datos con bloques',
+    nav: 'Principal', nav_herramientas: 'Ferramentas', nav_sobre: 'Sobre nós', idioma: 'Idioma',
+    hero_t: 'Traballar con datos, bloque a bloque.',
+    hero_p: 'BlockSuite reúne tres ferramentas da UPC para analizar datos, visualizalos e presentalos encaixando bloques. Sen rexistro e sen intelixencia artificial: cada paso decídelo ti.',
+    hero_cta: 'Abrir Blocklytics', hero_cta2: 'Ver as ferramentas',
+    herr_t: 'Tres ferramentas, un mesmo sistema de bloques',
+    blocklytics_tipo: 'Analítica de datos',
+    blocklytics_desc: 'Conecta bloques para preparar os datos, resumilos, representalos e axustar modelos. Todo se calcula no teu navegador: os datos non se envían a ningún servidor. Interface en castelán.',
+    blockviz_tipo: 'Visualización de datos',
+    blockviz_desc: 'Constrúe gráficos con bloques, desde os datos ata o deseño final.',
+    blockstory_tipo: 'Presentacións',
+    blockstory_desc: 'Crea presentacións a partir dunha argumentación sólida e robusta: desde a idea principal ata os argumentos e os datos que a sosteñen.',
+    estado_lista: 'Dispoñible', estado_obras: 'En desenvolvemento', abrir: 'Abrir', pestana: '(ábrese noutra lapela)',
+    sobre_t: 'Sobre nós',
+    sobre_grupo_t: 'O equipo',
+    sobre_grupo_p: 'BlockSuite deséñao e desenvólveo un equipo de profesorado e investigación da Universitat Politècnica de Catalunya que ensina analítica de datos en graos, másteres e formación para empresas.',
+    sobre_lab_t: 'TechTalent-Lab',
+    sobre_lab_p: 'O Laboratorio para o Desenvolvemento do Talento Técnico da UPC estuda a intersección entre persoas, datos e tecnoloxía nas organizacións, con investigación científica, formación para empresas e consultoría estratéxica. As súas dúas liñas son a xestión do talento e a tecnoloxía, e a visualización e o storytelling con datos.',
+    sobre_lab_enlace: 'Visitar o TechTalent-Lab',
     pie: 'Universitat Politècnica de Catalunya · TechTalent-Lab',
   },
   en: {
