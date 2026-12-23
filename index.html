@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BlockSuite</title>
+<meta name="description" content="BlockSuite: Blocklytics, Blockviz y Blockstory. Analizar, visualizar y presentar datos con bloques. UPC · TechTalent-Lab.">
+<link rel="icon" href="logos/blocksuite.svg" type="image/svg+xml">
+<link rel="icon" href="logos/blocksuite.ico" sizes="32x32">
+<link rel="apple-touch-icon" href="logos/blocksuite-180.png">
+<link rel="stylesheet" href="portal.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap top-in">
+    <a class="marca" href="#inicio" aria-label="BlockSuite">
+      <img src="logos/blocksuite.svg" width="34" height="34" alt="">
+      <span class="wm"><b>Block</b>Suite</span>
+    </a>
+    <nav class="nav" data-t-aria="nav">
+      <a href="#herramientas" data-t="nav_herramientas" class="solo-ancho"></a>
+      <a href="#sobre" data-t="nav_sobre" class="solo-ancho"></a>
+      <div class="idiomas" role="group" data-t-aria="idioma">
+        <button type="button" data-lang="es" lang="es" aria-label="Castellano">ES</button><button type="button" data-lang="ca" lang="ca" aria-label="Català">CA</button><button type="button" data-lang="en" lang="en" aria-label="English">EN</button>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main id="inicio">
+  <section class="hero wrap">
+    <h1 data-t="hero_t"></h1>
+    <p class="lead" data-t="hero_p"></p>
+    <div class="acciones">
+      <a class="boton grande" id="heroCta" target="_blank" rel="noopener" data-t="hero_cta"></a>
+      <a class="boton grande claro" href="#herramientas" data-t="hero_cta2"></a>
+    </div>
+  </section>
+  <section class="wrap bloque" id="herramientas" aria-labelledby="herrT">
+    <h2 id="herrT" class="eti" data-t="herr_t"></h2>
+    <div class="tarjetas" id="tarjetas"></div>
+  </section>
+  <section class="wrap bloque" id="sobre" aria-labelledby="sobreT">
+    <h2 id="sobreT" class="eti" data-t="sobre_t"></h2>
+    <div class="sobre">
+      <div><h3 data-t="sobre_grupo_t"></h3><p data-t="sobre_grupo_p"></p></div>
+      <div><h3 data-t="sobre_lab_t"></h3><p data-t="sobre_lab_p"></p>
+        <a class="flecha" href="https://techtalent-lab.upc.edu/" rel="noopener" target="_blank" data-t="sobre_lab_enlace"></a></div>
+    </div>
+  </section>
+</main>
+
+<footer class="pie">
+  <div class="wrap pie-in"><span data-t="pie"></span></div>
+</footer>
+<script src="herramientas.js"></script>
+<script src="textos.js"></script>
+<script src="portal.js"></script>
+</body>
+</html>
